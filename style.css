@@ -1,0 +1,167 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 5%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+/* MOBILE */
+.menu-toggle{
+display:none;
+}
+
+/* HERO */
+.hero{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 20px;
+min-height:100vh;
+}
+
+.profile{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #38bdf8;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+margin-bottom:20px;
+}
+
+.tag{
+color:#94a3b8;
+margin:10px 0;
+}
+
+/* SOCIAL */
+.socials i{
+font-size:25px;
+margin:10px;
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#38bdf8;
+color:black;
+border-radius:20px;
+text-decoration:none;
+margin-top:10px;
+}
+
+/* SECTION */
+.card-section{
+max-width:1000px;
+margin:40px auto;
+padding:30px;
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+}
+
+/* SKILLS */
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.skills div{
+background:#1e293b;
+padding:15px;
+border-radius:10px;
+}
+
+/* PROJECT */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact-link{
+color:#38bdf8;
+text-decoration:none;
+}
+
+.contact-link:hover{
+text-decoration:underline;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+font-size:22px;
+cursor:pointer;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+background:#020617;
+position:absolute;
+top:60px;
+left:0;
+width:100%;
+padding:20px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.profile{
+width:160px;
+height:160px;
+}
+
+}
